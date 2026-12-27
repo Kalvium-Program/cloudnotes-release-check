@@ -1,0 +1,5 @@
+{
+  "backends": [
+    {"id": "notes-1", "zone": "zone-a"}
+  ]
+}
